@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T14:02:36.841525+00:00",
+  "updated": "2026-12-10T05:24:33.792066+00:00",
   "source": "https://gamewith.jp/7taizai/article/show/158813",
   "rows": [
     {
@@ -1555,6 +1555,31 @@
     {
       "cells": [
         {
+          "text": "十戒 デリエリ",
+          "imgSrc": "https://img.gamewith.jp/article_tools/7taizai/gacha/188412_i.png"
+        },
+        {
+          "text": "105,940",
+          "imgSrc": null
+        },
+        {
+          "text": "8,200",
+          "imgSrc": null
+        },
+        {
+          "text": "6,237",
+          "imgSrc": null
+        },
+        {
+          "text": "38,666",
+          "imgSrc": null
+        }
+      ],
+      "isHeader": false
+    },
+    {
+      "cells": [
+        {
           "text": "影の軍団 ベル",
           "imgSrc": "https://img.gamewith.jp/article_tools/7taizai/gacha/504645_i.png"
         },
@@ -2072,6 +2097,31 @@
         },
         {
           "text": "38,208",
+          "imgSrc": null
+        }
+      ],
+      "isHeader": false
+    },
+    {
+      "cells": [
+        {
+          "text": "聖夜の使徒 リュドシエル",
+          "imgSrc": "https://img.gamewith.jp/article_tools/7taizai/gacha/594946_i.png"
+        },
+        {
+          "text": "106,700",
+          "imgSrc": null
+        },
+        {
+          "text": "7,428",
+          "imgSrc": null
+        },
+        {
+          "text": "6,136",
+          "imgSrc": null
+        },
+        {
+          "text": "38,170",
           "imgSrc": null
         }
       ],
@@ -6772,31 +6822,6 @@
         },
         {
           "text": "32,478",
-          "imgSrc": null
-        }
-      ],
-      "isHeader": false
-    },
-    {
-      "cells": [
-        {
-          "text": "十戒 デリエリ",
-          "imgSrc": "https://img.gamewith.jp/article_tools/7taizai/gacha/188412_i.png"
-        },
-        {
-          "text": "93,165",
-          "imgSrc": null
-        },
-        {
-          "text": "6,981",
-          "imgSrc": null
-        },
-        {
-          "text": "5,395",
-          "imgSrc": null
-        },
-        {
-          "text": "32,473",
           "imgSrc": null
         }
       ],
