@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T01:55:01.092180+00:00",
+  "updated": "2026-12-23T08:09:37.185168+00:00",
   "source": "https://gamewith.jp/7taizai/article/show/158813",
   "rows": [
     {
@@ -122,6 +122,31 @@
         },
         {
           "text": "42,156",
+          "imgSrc": null
+        }
+      ],
+      "isHeader": false
+    },
+    {
+      "cells": [
+        {
+          "text": "太陽の盟約 マエル＆エスカノール",
+          "imgSrc": "https://img.gamewith.jp/article_tools/7taizai/gacha/596474_i.png"
+        },
+        {
+          "text": "115,880",
+          "imgSrc": null
+        },
+        {
+          "text": "8,776",
+          "imgSrc": null
+        },
+        {
+          "text": "6,521",
+          "imgSrc": null
+        },
+        {
+          "text": "42,095",
           "imgSrc": null
         }
       ],
